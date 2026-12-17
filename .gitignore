@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 data/raw/
 .DS_Store
+results/p5_pit/
