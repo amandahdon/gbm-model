@@ -7,3 +7,4 @@ arch
 statsmodels
 pytest
 jupyter
+tabulate
